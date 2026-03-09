@@ -1,0 +1,474 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Utkarsh Verma Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f4f6ff;
+color:#333;
+transition:0.3s;
+}
+
+/* DARK MODE */
+
+body.dark{
+background:#0f172a;
+color:white;
+}
+
+body.dark header{
+background:#1e293b;
+}
+
+body.dark .card{
+background:#1e293b;
+color:white;
+}
+
+body.dark nav a{
+color:white;
+}
+
+body.dark footer{
+background:#020617;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:white;
+position:sticky;
+top:0;
+z-index:10;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+header nav a{
+margin:0 12px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+.header-actions button{
+background:none;
+border:none;
+font-size:20px;
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+padding:80px 8%;
+}
+
+.hero-content{
+display:flex;
+align-items:center;
+justify-content:space-between;
+flex-wrap:wrap;
+}
+
+.hero-text h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.typing{
+color:#4f46e5;
+font-weight:600;
+margin-bottom:20px;
+}
+
+.hero-buttons .btn{
+padding:10px 20px;
+background:#4f46e5;
+color:white;
+text-decoration:none;
+border-radius:6px;
+margin-right:10px;
+}
+
+.hero-image img{
+width:240px;
+border-radius:50%;
+}
+
+/* SECTIONS */
+
+section{
+padding:70px 8%;
+}
+
+h2{
+margin-bottom:30px;
+font-size:30px;
+}
+
+/* CARD */
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+/* GRID */
+
+.skills-grid,
+.education-grid,
+.trainings-grid,
+.projects-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+/* SKILL ICONS */
+
+.skills-grid .card i{
+font-size:22px;
+color:#4f46e5;
+margin-right:8px;
+}
+
+/* PROJECT HOVER */
+
+.projects-grid .card:hover{
+transform:translateY(-8px);
+box-shadow:0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* CONTACT */
+
+.contact-container{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+form input,
+form textarea{
+width:100%;
+padding:10px;
+margin-bottom:10px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+form button{
+background:#4f46e5;
+color:white;
+padding:10px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:25px;
+background:#111;
+color:white;
+margin-top:40px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero-content{
+flex-direction:column;
+text-align:center;
+}
+
+.contact-container{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header data-aos="fade-down">
+
+<h2 class="header-title">Utkarsh Verma</h2>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="#trainings">Trainings</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="header-actions">
+<button onclick="toggleTheme()">🌙</button>
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="hero-text" data-aos="fade-right">
+
+<h1>I am Utkarsh Verma</h1>
+
+<div class="typing" id="typing"></div>
+
+<div class="hero-buttons">
+<a href="#projects" class="btn">See Projects</a>
+<a href="assets/data/utKCV.pdf" download class="btn">Download Resume</a>
+</div>
+
+</div>
+
+<div class="hero-image" data-aos="fade-left">
+<img src="assets/data/pic.png" alt="Utkarsh">
+</div>
+
+</div>
+
+</section>
+
+<section id="about" data-aos="fade-up">
+
+<h2>About Me</h2>
+
+<div class="card">
+
+I am a passionate full-stack PHP developer skilled in building responsive, modern and functional digital experiences using HTML, CSS, JavaScript, PHP, Laravel, and MySQL.
+
+<br><br>
+
+<strong>Currently:</strong> I am working as a <b>Web Developer (Laravel)</b> at <b>Rutecho IT Solution</b>.
+
+</div>
+
+</section>
+
+<section id="skills" data-aos="fade-up">
+
+<h2>Skills</h2>
+
+<div class="skills-grid">
+
+<div class="card"><i class="fab fa-html5"></i> HTML, CSS, Bootstrap</div>
+<div class="card"><i class="fab fa-js"></i> JavaScript</div>
+<div class="card"><i class="fab fa-laravel"></i> PHP, Laravel</div>
+<div class="card"><i class="fas fa-database"></i> MySQL & SQL</div>
+<div class="card"><i class="fab fa-python"></i> Python</div>
+<div class="card"><i class="fas fa-file-excel"></i> Excel, PowerPoint</div>
+
+</div>
+
+</section>
+
+<section id="education" data-aos="fade-up">
+
+<h2>Education</h2>
+
+<div class="education-grid">
+
+<div class="card">
+<h3>B.Tech CSE</h3>
+<p>B.N. College of Engineering and Technology (Lucknow)</p>
+<p>7.44 CGPA</p>
+</div>
+
+<div class="card">
+<h3>Intermediate</h3>
+<p>Sita Inter College (Mahmudabad)</p>
+<p>87.6%</p>
+</div>
+
+<div class="card">
+<h3>High School</h3>
+<p>Sita Inter College (Mahmudabad)</p>
+<p>82%</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="trainings" data-aos="fade-up">
+
+<h2>Internships | Trainings | Workshops</h2>
+
+<div class="trainings-grid">
+
+<div class="card">
+<h3>Full Stack Developer Intern – Ekana Technologies</h3>
+<p>6 month training in HTML, CSS, JavaScript, Laravel, PHP, MySQL.</p>
+</div>
+
+<div class="card">
+<h3>Web Technology Workshop</h3>
+<p>HTML, CSS, JavaScript and Bootstrap practical training.</p>
+</div>
+
+<div class="card">
+<h3>Python Programming with Raspberry Pi</h3>
+<p>Workshop on embedded systems and IoT.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects" data-aos="fade-up">
+
+<h2>Projects</h2>
+
+<div class="projects-grid">
+
+<div class="card">
+<strong>WITCET</strong><br>
+Educational website<br><br>
+<a class="btn" href="https://www.witcet.online/" target="_blank">Open</a>
+</div>
+
+<div class="card">
+<strong>ImagePDF Converter</strong><br>
+PDF/Image tools<br><br>
+<a class="btn" href="https://imagepdf-converter.netlify.app/" target="_blank">Open</a>
+</div>
+
+<div class="card">
+<strong>Ticket Management</strong><br>
+Issue tracking<br><br>
+<a class="btn" href="https://tickets-management.netlify.app/" target="_blank">Open</a>
+</div>
+
+<div class="card">
+<strong>Expense Tracker</strong><br>
+Track budgets<br><br>
+<a class="btn" href="https://expensive-tracker.page.gd/index.php" target="_blank">Open</a>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" data-aos="fade-up">
+
+<h2>Contact</h2>
+
+<div class="contact-container">
+
+<div>
+<h3>Email</h3>
+<p>vermautkarsh984@gmail.com</p>
+</div>
+
+<form action="https://formsubmit.co/vermautkarsh984@gmail.com" method="POST">
+
+<input type="text" name="name" placeholder="Name" required>
+<input type="email" name="email" placeholder="Email" required>
+<textarea name="message" rows="6" placeholder="Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Utkarsh Verma
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+
+/* AOS */
+
+AOS.init();
+
+/* THEME */
+
+function toggleTheme(){
+
+document.body.classList.toggle("dark");
+
+if(document.body.classList.contains("dark")){
+
+localStorage.setItem("theme","dark");
+
+}else{
+
+localStorage.setItem("theme","light");
+
+}
+
+}
+
+/* LOAD SAVED THEME */
+
+if(localStorage.getItem("theme")==="dark"){
+
+document.body.classList.add("dark");
+
+}
+
+/* TYPING */
+
+const text="Full Stack Developer | Laravel Developer";
+
+let i=0;
+
+function typing(){
+
+if(i<text.length){
+
+document.getElementById("typing").innerHTML+=text.charAt(i);
+
+i++;
+
+setTimeout(typing,80);
+
+}
+
+}
+
+typing();
+
+</script>
+
+</body>
+</html>
+```
